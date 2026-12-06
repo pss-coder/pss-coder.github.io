@@ -4,12 +4,12 @@ summary: An offline-first mobile app that turns bank and credit card PDF stateme
 techStack:
   - Flutter
   - Dart
-repoUrl: ""
-liveUrl: ""
+liveUrl: https://one-statement.vercel.app/
+repoUrl: ''
+coverImage: ''
+logo: ''
 featured: true
 sortOrder: 1
-coverImage: ""
-logo: ""
 ---
 
 Built with Flutter, OneStatement parses bank and credit card PDF statements into structured, categorised financial insights.
