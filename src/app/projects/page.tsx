@@ -70,8 +70,8 @@ export default async function Projects() {
 
           return (
             <Card as="li" key={project.slug}>
-              <div className="relative aspect-[16/9] w-full overflow-hidden rounded-xl">
-                {project.coverImage ? (
+              {project.coverImage ? (
+                <div className="relative mb-6 aspect-[16/9] w-full overflow-hidden rounded-xl">
                   <Image
                     src={withBasePath(project.coverImage)}
                     alt={project.title}
@@ -79,10 +79,10 @@ export default async function Projects() {
                     className="object-cover"
                     sizes="(min-width: 640px) 400px, 100vw"
                   />
-                ) : null}
-              </div>
+                </div>
+              ) : null}
 
-              <div className="mt-6 flex items-center gap-3">
+              <div className="flex items-center gap-3">
                 {project.logo ? (
                   <Image
                     src={withBasePath(project.logo)}

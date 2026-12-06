@@ -96,6 +96,7 @@ collections:
               - { name: end, label: End (e.g. Present), widget: string }
               - { name: location, label: Location, widget: string }
               - { name: summary, label: Summary, widget: text }
+              - { name: highlights, label: Highlights (bullet points), widget: list, required: false, default: [] }
               - { name: skills, label: Skills, widget: list, required: false, default: [] }
           - name: education
             label: Education

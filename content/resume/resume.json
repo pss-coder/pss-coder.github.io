@@ -6,58 +6,125 @@
   ],
   "workExperiences": [
     {
-      "company": "DxdHub",
-      "title": "Software Engineer",
-      "start": "2024",
-      "end": "2025",
+      "company": "Life Fitness",
+      "title": "iOS Software Engineer",
+      "start": "Apr 2026",
+      "end": "Present",
       "location": "Singapore",
-      "summary": "Built product features across the web stack with a focus on reliable delivery, clear UX, and maintainable frontend architecture.",
+      "summary": "Delivering iOS features and production fixes for a fitness app serving hundreds of thousands of users, across search, analytics, navigation, media playback, push notifications and platform integrations.",
+      "highlights": [
+        "Improved multilingual search across 11 supported languages with localized text matching, diacritic-insensitive normalization and a lightweight search-ranking index.",
+        "Implemented Live Activities for the rest timer on iOS 16+, using availability checks, compiler directives and multi-target configuration to stay backward compatible.",
+        "Enabled China-compliant media playback within a single iOS build via App Store storefront detection and API endpoint routing.",
+        "Integrated APNs with backend notification workflows and implemented Apple HealthKit read/write permissions, data transformation and backend sync."
+      ],
       "skills": [
-        "Next.js",
-        "TypeScript",
-        "PostgreSQL",
-        "Tailwind CSS"
+        "Swift",
+        "UIKit",
+        "SwiftUI",
+        "APNs",
+        "HealthKit",
+        "Live Activities"
+      ]
+    },
+    {
+      "company": "Morrow.Health",
+      "title": "Associate Product Manager",
+      "start": "Dec 2025",
+      "end": "Mar 2026",
+      "location": "Singapore",
+      "summary": "Shaped product for a digital health clinic, working directly with doctors, medical teams and engineers to turn clinical workflows into product requirements.",
+      "highlights": [
+        "Reduced patient report preparation time from over 1 hour to 15–30 minutes by streamlining clinical data extraction, documentation and report generation.",
+        "Facilitated design thinking sessions with doctors and medical teams to map clinical workflows and translate needs into requirements and UI/UX improvements.",
+        "Synthesised 100+ structured feedback points from employee and friends-and-family testing, prioritising improvements with RICE and HEART frameworks.",
+        "Enabled SMS-based OTP authentication by setting up Singapore’s SMS Sender ID Registry (SSIR) registration."
+      ],
+      "skills": [
+        "Product Management",
+        "Design Thinking",
+        "PlatoMedical",
+        "RICE",
+        "HEART"
+      ]
+    },
+    {
+      "company": "A*STAR DxD Hub",
+      "title": "Software Engineer",
+      "start": "Aug 2024",
+      "end": "Nov 2025",
+      "location": "Singapore",
+      "summary": "Built clinical prototypes and production apps for the Software Medical Team, spanning iOS, Flutter, React Native and AWS serverless backends.",
+      "highlights": [
+        "Developed an iOS wound assessment app with Swift, ARKit and SceneKit for real-time AR wound measurements.",
+        "Led development of a Flutter app (BLoC architecture) for facial-scan-based stress detection, supporting clinical pilot deployments.",
+        "Integrated HL7 FHIR APIs into an AI-powered pregnancy triage system, consolidating fragmented healthcare datasets into one clinical workflow.",
+        "Implemented a multi-tenant admin platform with Node.js, React Native, AWS Serverless and Docker for secure tenant-based access."
+      ],
+      "skills": [
+        "Swift",
+        "ARKit",
+        "Flutter",
+        "React Native",
+        "Node.js",
+        "AWS Serverless",
+        "HL7 FHIR",
+        "Python"
       ]
     },
     {
       "company": "Apple",
-      "title": "Specialist",
+      "title": "Retail Specialist",
       "start": "Jun 2024",
       "end": "Dec 2024",
       "location": "Singapore",
-      "summary": "Supported customers across hardware and software issues while maintaining a high bar for communication, empathy, and problem-solving.",
+      "summary": "Supported customers at Apple Orchard Road across Apple hardware and software products.",
+      "highlights": [
+        "Delivered high-quality technical support across Apple hardware and software products.",
+        "Achieved 95% customer satisfaction and resolved 98% of customer escalations."
+      ],
       "skills": [
         "Customer Experience",
-        "Hardware Support",
-        "Team Collaboration"
+        "Technical Support"
       ]
     },
     {
       "company": "MOH Office for Healthcare Transformation",
-      "title": "Healthcare Product Engineer",
+      "title": "Product Intern",
       "start": "Jan 2024",
       "end": "Jun 2024",
       "location": "Singapore",
-      "summary": "Worked on healthcare product initiatives spanning engineering, product thinking, and service design for real-world operational needs.",
+      "summary": "Mobile In Patient / One Care Plan team, building healthcare data exchange and automation tools.",
+      "highlights": [
+        "Built an HL7 FHIR-compliant web application using Next.js and Medplum for secure healthcare data exchange between providers.",
+        "Integrated Twilio messaging APIs to automate patient and provider notifications.",
+        "Automated hospital billing validation workflows using VBA, reducing manual processing time by 50%."
+      ],
       "skills": [
-        "React",
-        "Python",
-        "Healthcare IT",
-        "Product Design"
+        "Next.js",
+        "Medplum",
+        "HL7 FHIR",
+        "Twilio",
+        "VBA"
       ]
     },
     {
       "company": "TradeBay",
       "title": "Product Owner",
-      "start": "2022",
-      "end": "2022",
-      "location": "Singapore",
-      "summary": "Led product direction, aligned stakeholders, and translated user and business requirements into actionable product work.",
+      "start": "Jan 2022",
+      "end": "Dec 2022",
+      "location": "Sweden",
+      "summary": "Led product for a B2B marketplace connecting fruit suppliers and buyers.",
+      "highlights": [
+        "Built an event-driven notification backend (Twilio Serverless, React), reducing latency by 40% and increasing user retention by 45%.",
+        "Facilitated €10,000+ in cross-border sales, aligning strategy via OKRs that drove a 20% sales increase.",
+        "Overhauled KYC and onboarding flows and conducted research with 100+ suppliers to inform the product roadmap."
+      ],
       "skills": [
-        "Agile",
-        "Product Strategy",
-        "UX",
-        "Stakeholder Management"
+        "Twilio Serverless",
+        "React",
+        "OKRs",
+        "User Research"
       ]
     }
   ],

@@ -14,6 +14,7 @@ export interface WorkExperience {
   end: string
   location: string
   summary: string
+  highlights?: string[]
   skills: string[]
 }
 
