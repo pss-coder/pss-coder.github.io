@@ -97,6 +97,20 @@ export default async function Projects() {
 
               <Card.Description>{project.summary}</Card.Description>
 
+              {project.liveUrl ? (
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="relative z-30 mt-3 flex items-center text-sm font-medium text-teal-500 transition hover:text-teal-600 dark:text-teal-400 dark:hover:text-teal-300"
+                >
+                  <LinkIcon className="h-5 w-5 flex-none" />
+                  <span className="ml-1.5 break-all">
+                    {project.liveUrl.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}
+                  </span>
+                </a>
+              ) : null}
+
               {project.techStack.length > 0 ? (
                 <div className="relative z-20 mt-4 flex flex-wrap gap-2">
                   {project.techStack.map((tech) => (
@@ -124,7 +138,7 @@ export default async function Projects() {
                 </details>
               ) : null}
 
-              {link ? (
+              {link && !project.liveUrl ? (
                 <p className="relative z-10 mt-6 flex text-sm font-medium text-zinc-400 transition group-hover:text-teal-500 dark:text-zinc-200">
                   <LinkIcon className="h-6 w-6 flex-none" />
                   <span className="ml-2">{link.label}</span>
